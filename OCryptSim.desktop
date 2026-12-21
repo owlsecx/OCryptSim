@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OCryptSim
+GenericName=Ransomware Behavior Detection Simulator
+Comment=Sandboxed ransomware-behavior simulator for EDR/SIEM detection testing (dry-run, /tmp only)
+Exec=x-terminal-emulator -e bash -c "sudo /usr/bin/OCryptSim; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OAttack;
+StartupNotify=true
