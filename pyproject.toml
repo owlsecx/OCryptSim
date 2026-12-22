@@ -8,7 +8,7 @@ version = "1.0"
 description = "Ransomware behavior simulator — sandboxed, non-destructive emulation of ransomware-like behaviour chains inside an approved /tmp sandbox for purple-team and detection testing, dry-run by default, with a detection checklist and MITRE coverage export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["ransomware", "simulation", "purple-team", "detection", "sandbox", "owlsec"]
 classifiers = [
