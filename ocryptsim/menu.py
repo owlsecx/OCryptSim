@@ -58,9 +58,6 @@ def main_menu() -> None:
                   color(name, C.WHITE) +
                   color("─ " + desc, C.DIM))
         print()
-        print(color("  [D]", C.CYAN)    +
-              color("  Detections   ", C.WHITE) +
-              color("─ Expected EDR/XDR/SIEM alert reference", C.DIM))
         print(color("  [S]", C.DIM)     +
               color("  Settings     ", C.WHITE) +
               color("─ Target dir, file count, speed, output", C.DIM))
@@ -91,7 +88,7 @@ def main_menu() -> None:
                 f"[OCryptSim {VERSION}]\n", C.GREEN)),
                 sys.exit(0)),
             "H": lambda: (clear(), banner(), show_help(), pause()),
-            "D": lambda: (show_detections(), pause()),
+            "D": lambda: (module_detections(),      pause()),
             "S": lambda: (module_settings(), pause()),
             "1": lambda: (module_discovery(),       pause()),
             "2": lambda: (module_encrypt_sim(),     pause()),
@@ -102,7 +99,6 @@ def main_menu() -> None:
             "7": lambda: (module_linux_persist(),   pause()),
             "8": lambda: (module_full_chain(),      pause()),
             "9": lambda: (module_cleanup(),         pause()),
-            "D": lambda: (module_detections(),      pause()),
             "M": lambda: (module_mitre_export(),    pause()),
         }
         action = dispatch.get(choice)
